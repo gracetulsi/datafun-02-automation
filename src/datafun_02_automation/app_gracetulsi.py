@@ -179,22 +179,22 @@ def create_files_using_list_comprehension() -> None:
 
 
 def create_files_periodically() -> None:
-    # TODO: Create at least 5 files and less than 25 files with a delay between each creation.
-    # TODO: Change the filename format to start with your name or alias.
-    # TODO: Customize the content of each created file.
     """Create a small number of files with a delay between each creation.
 
-    Arguments: None
-    Returns:   None
+    Arguments:
+        None
+
+    Returns:
+        None
     """
     # Log the start of this function
     LOG.info("START FUNCTION 4: create_files_periodically()")
     LOG.info("WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.")
 
     # Define wait_seconds: Seconds to wait between file writes.
-    wait_seconds: int = 1
+    wait_seconds: int = 3
     # Define count: How many files to create.
-    count: int = 3
+    count: int = 13
 
     # Log the wait_seconds
     LOG.info(f"Waiting seconds between files: {wait_seconds}")
@@ -208,11 +208,11 @@ def create_files_periodically() -> None:
     while i <= count:
         # Define a filename that starts with my name and uses the counter
         # Use 02d formatting for leading zeros and two digits
-        filename: str = f"case_{i:02d}.txt"
+        filename: str = f"gracetulsi_{i:02d}.txt"
         # Define the path for my new file
         path: Path = ROOT_DIR / filename
         # Define some content to put in the new file
-        content: str = f"If we accidentally make an infinite loop, this will go forever... We're on file count:  {i}\n"
+        content: str = f"Automated file {i} created after waiting {wait_seconds} seconds\n"
         # Call the provided helper function to write the file and log it
         write_text_file(path, content)
 
