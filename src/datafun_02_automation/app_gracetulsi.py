@@ -1,6 +1,6 @@
-"""app_yourname.py - Project script.
+"""app_gracetulsi.py - Project script.
 
-Author: Your Name or Alias
+Author: Grace Tulsi
 Date: 2026-01
 
 Practice key Python skills:
@@ -19,16 +19,6 @@ Practice key Python skills:
 OBS:
   This is your file to practice and customize.
   Find the TODO comments, and as you complete each task, remove the TODO note.
-  TODO: Make all your files start with your name or alias in the filename
-
-TODO: Change the Author line of the docstring above to your name or alias.
-
-TODO: RENAME this file from app_yourname.py to something
-      that includes your name or alias, e.g., app_stellar_analytics.py.
-
-TODO: Update the opening line of the docstring above to match the new file name.
-
-TODO: Update the associated `uv run python` command in the README.md file.
 """
 
 
@@ -89,7 +79,7 @@ def create_files_from_numeric_range() -> None:
     # TODO: Change the docstring, variable names, code, and log messages accordingly.
     # TODO: Change the filename format to start with your name or alias.
     # TODO: Customize the content of each created file.
-    """Create one file per quarter for a given inclusive quarter range.
+    """Create one file per year for a given inclusive year range.
 
     Arguments: None
 
@@ -99,24 +89,24 @@ def create_files_from_numeric_range() -> None:
     LOG.info("START FUNCTION 1: create_files_from_numeric_range()")
 
     # Define a variable for the start
-    start_quarter: int = 1
+    start_year: int = 2023
     # Define a variable for the end
-    end_quarter: int = 4
+    end_year: int = 2026
 
     # LOG the starting name and value
-    LOG.info(f"Starting quarter: {start_quarter}")
+    LOG.info(f"Starting year: {start_year}")
 
     # LOG the ending name and value
-    LOG.info(f"Ending quarter: {end_quarter}")
+    LOG.info(f"Ending year: {end_year}")
 
     # For each number in the range (add one to the end to be INCLUSIVE)
-    for quarter_number in range(start_quarter, end_quarter + 1):
+    for year in range(start_year, end_year + 1):
         # Define a filename that starts with my name and uses the quarter number
-        filename: str = f"case_quarter_{quarter_number}.txt"
+        filename: str = f"gracetulsi_year_{year}.txt"
         # Define the path for my new file
         path: Path = ROOT_DIR / filename
         # Define some content to put in the new file
-        content: str = f"Here is my report for quarter number: {quarter_number}\n"
+        content: str = f"Report for calendar year: {year}\n"
         # Call the provided helper function to write the file and log it
         write_text_file(path, content)
 

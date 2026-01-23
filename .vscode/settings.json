@@ -30,5 +30,6 @@
       ".github/workflows/*.yml",
       ".github/workflows/*.yaml"
     ]
-  }
+  },
+  "python-envs.pythonProjects": []
 }
