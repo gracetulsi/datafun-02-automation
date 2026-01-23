@@ -406,3 +406,147 @@
 2026-01-22 23:49:53 | INFO | P02 | WROTE file: gracetulsi_13.txt
 2026-01-22 23:49:53 | INFO | P02 | Waiting 3 seconds...
 2026-01-22 23:49:56 | INFO | P02 | END main()
+2026-01-23 13:43:22 | INFO | P02 | === RUN START ===
+2026-01-23 13:43:22 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-23 13:43:22 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-23 13:43:22 | INFO | P02 | python=3.14.2
+2026-01-23 13:43:22 | INFO | P02 | os=Windows 11
+2026-01-23 13:43:22 | INFO | P02 | shell=powershell
+2026-01-23 13:43:22 | INFO | P02 | cwd=.
+2026-01-23 13:43:22 | INFO | P02 | github_actions=False
+2026-01-23 13:43:22 | INFO | P02 | START main()
+2026-01-23 13:43:22 | INFO | P02 | START FUNCTION 1: create_files_from_numeric_range()
+2026-01-23 13:43:22 | INFO | P02 | Starting year: 2023
+2026-01-23 13:43:22 | INFO | P02 | Ending year: 2026
+2026-01-23 13:43:22 | INFO | P02 | WROTE file: gracetulsi_year_2023.txt
+2026-01-23 13:43:22 | INFO | P02 | WROTE file: gracetulsi_year_2024.txt
+2026-01-23 13:43:22 | INFO | P02 | WROTE file: gracetulsi_year_2025.txt
+2026-01-23 13:43:22 | INFO | P02 | WROTE file: gracetulsi_year_2026.txt
+2026-01-23 13:43:22 | INFO | P02 | START FUNCTION 2: create_files_from_list()
+2026-01-23 13:43:22 | INFO | P02 | Activities list =['backpacking', 'hiking', 'paddleboarding', 'yoga']
+2026-01-23 13:43:22 | INFO | P02 | WROTE file: gracetulsi_backpacking.txt
+2026-01-23 13:43:22 | INFO | P02 | WROTE file: gracetulsi_hiking.txt
+2026-01-23 13:43:22 | INFO | P02 | WROTE file: gracetulsi_paddleboarding.txt
+2026-01-23 13:43:22 | INFO | P02 | WROTE file: gracetulsi_yoga.txt
+2026-01-23 13:43:22 | INFO | P02 | START FUNCTION 3: create_files_using_list_comprehension()
+2026-01-23 13:43:22 | INFO | P02 | WHY: Use list comprehension to TRANSFORM a list into a new list.
+2026-01-23 13:43:22 | INFO | P02 | WHY: They are super compact list transformations.
+2026-01-23 13:43:22 | INFO | P02 | Read it as <do this logic> FOR each <item> IN <list>.
+2026-01-23 13:43:22 | INFO | P02 | Rivers list =['elwha', 'hoh', 'sol_duc', 'dosewallips']
+2026-01-23 13:43:22 | INFO | P02 | WROTE file: gracetulsi_river_elwha.txt
+2026-01-23 13:43:22 | INFO | P02 | WROTE file: gracetulsi_river_hoh.txt
+2026-01-23 13:43:22 | INFO | P02 | WROTE file: gracetulsi_river_sol_duc.txt
+2026-01-23 13:43:22 | INFO | P02 | WROTE file: gracetulsi_river_dosewallips.txt
+2026-01-23 13:43:22 | INFO | P02 | START FUNCTION 4: create_files_periodically()
+2026-01-23 13:43:22 | INFO | P02 | WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.
+2026-01-23 13:43:22 | INFO | P02 | Waiting seconds between files: 3
+2026-01-23 13:43:22 | INFO | P02 | Number of files to create: 13
+2026-01-23 13:43:22 | INFO | P02 | WROTE file: gracetulsi_01.txt
+2026-01-23 13:43:22 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:43:25 | INFO | P02 | WROTE file: gracetulsi_02.txt
+2026-01-23 13:43:25 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:43:28 | INFO | P02 | WROTE file: gracetulsi_03.txt
+2026-01-23 13:43:28 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:43:31 | INFO | P02 | WROTE file: gracetulsi_04.txt
+2026-01-23 13:43:31 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:43:34 | INFO | P02 | WROTE file: gracetulsi_05.txt
+2026-01-23 13:43:34 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:43:37 | INFO | P02 | WROTE file: gracetulsi_06.txt
+2026-01-23 13:43:37 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:43:40 | INFO | P02 | WROTE file: gracetulsi_07.txt
+2026-01-23 13:43:40 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:43:43 | INFO | P02 | WROTE file: gracetulsi_08.txt
+2026-01-23 13:43:43 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:43:46 | INFO | P02 | WROTE file: gracetulsi_09.txt
+2026-01-23 13:43:46 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:43:49 | INFO | P02 | WROTE file: gracetulsi_10.txt
+2026-01-23 13:43:49 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:43:52 | INFO | P02 | WROTE file: gracetulsi_11.txt
+2026-01-23 13:43:52 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:43:55 | INFO | P02 | WROTE file: gracetulsi_12.txt
+2026-01-23 13:43:55 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:43:58 | INFO | P02 | WROTE file: gracetulsi_13.txt
+2026-01-23 13:43:58 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:44:01 | INFO | P02 | START BONUS FUNCTION: create_center_directories()
+2026-01-23 13:44:01 | INFO | P02 | Number of centers to create: 8
+2026-01-23 13:44:01 | INFO | P02 | Created directory: C:\Repos\datafun-02-automation\writing_center
+2026-01-23 13:44:01 | INFO | P02 | Created directory: C:\Repos\datafun-02-automation\math_center
+2026-01-23 13:44:01 | INFO | P02 | Created directory: C:\Repos\datafun-02-automation\tutoring_center
+2026-01-23 13:44:01 | INFO | P02 | Created directory: C:\Repos\datafun-02-automation\etutoring
+2026-01-23 13:44:01 | INFO | P02 | Created directory: C:\Repos\datafun-02-automation\phi_theta_kappa
+2026-01-23 13:44:01 | INFO | P02 | Created directory: C:\Repos\datafun-02-automation\ai_committee
+2026-01-23 13:44:01 | INFO | P02 | Created directory: C:\Repos\datafun-02-automation\digital_equity_committee
+2026-01-23 13:44:01 | INFO | P02 | Created directory: C:\Repos\datafun-02-automation\center_for_equity_teaching_and_learning
+2026-01-23 13:44:01 | INFO | P02 | END main()
+2026-01-23 13:55:09 | INFO | P02 | === RUN START ===
+2026-01-23 13:55:09 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-23 13:55:09 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-23 13:55:09 | INFO | P02 | python=3.14.2
+2026-01-23 13:55:09 | INFO | P02 | os=Windows 11
+2026-01-23 13:55:09 | INFO | P02 | shell=powershell
+2026-01-23 13:55:09 | INFO | P02 | cwd=.
+2026-01-23 13:55:09 | INFO | P02 | github_actions=False
+2026-01-23 13:55:09 | INFO | P02 | START main()
+2026-01-23 13:55:09 | INFO | P02 | START FUNCTION 1: create_files_from_numeric_range()
+2026-01-23 13:55:09 | INFO | P02 | Starting year: 2023
+2026-01-23 13:55:09 | INFO | P02 | Ending year: 2026
+2026-01-23 13:55:09 | INFO | P02 | WROTE file: gracetulsi_year_2023.txt
+2026-01-23 13:55:09 | INFO | P02 | WROTE file: gracetulsi_year_2024.txt
+2026-01-23 13:55:09 | INFO | P02 | WROTE file: gracetulsi_year_2025.txt
+2026-01-23 13:55:09 | INFO | P02 | WROTE file: gracetulsi_year_2026.txt
+2026-01-23 13:55:09 | INFO | P02 | START BONUS FUNCTION: create_center_directories()
+2026-01-23 13:55:09 | INFO | P02 | Number of centers to create: 8
+2026-01-23 13:55:09 | INFO | P02 | Created directory: C:\Repos\datafun-02-automation\writing_center
+2026-01-23 13:55:09 | INFO | P02 | Created directory: C:\Repos\datafun-02-automation\math_center
+2026-01-23 13:55:09 | INFO | P02 | Created directory: C:\Repos\datafun-02-automation\tutoring_center
+2026-01-23 13:55:09 | INFO | P02 | Created directory: C:\Repos\datafun-02-automation\etutoring
+2026-01-23 13:55:09 | INFO | P02 | Created directory: C:\Repos\datafun-02-automation\phi_theta_kappa
+2026-01-23 13:55:09 | INFO | P02 | Created directory: C:\Repos\datafun-02-automation\ai_committee
+2026-01-23 13:55:09 | INFO | P02 | Created directory: C:\Repos\datafun-02-automation\digital_equity_committee
+2026-01-23 13:55:09 | INFO | P02 | Created directory: C:\Repos\datafun-02-automation\center_for_equity_teaching_and_learning
+2026-01-23 13:55:09 | INFO | P02 | START FUNCTION 2: create_files_from_list()
+2026-01-23 13:55:09 | INFO | P02 | Activities list =['backpacking', 'hiking', 'paddleboarding', 'yoga']
+2026-01-23 13:55:09 | INFO | P02 | WROTE file: gracetulsi_backpacking.txt
+2026-01-23 13:55:09 | INFO | P02 | WROTE file: gracetulsi_hiking.txt
+2026-01-23 13:55:09 | INFO | P02 | WROTE file: gracetulsi_paddleboarding.txt
+2026-01-23 13:55:09 | INFO | P02 | WROTE file: gracetulsi_yoga.txt
+2026-01-23 13:55:09 | INFO | P02 | START FUNCTION 3: create_files_using_list_comprehension()
+2026-01-23 13:55:09 | INFO | P02 | WHY: Use list comprehension to TRANSFORM a list into a new list.
+2026-01-23 13:55:09 | INFO | P02 | WHY: They are super compact list transformations.
+2026-01-23 13:55:09 | INFO | P02 | Read it as <do this logic> FOR each <item> IN <list>.
+2026-01-23 13:55:09 | INFO | P02 | Rivers list =['elwha', 'hoh', 'sol_duc', 'dosewallips']
+2026-01-23 13:55:09 | INFO | P02 | WROTE file: gracetulsi_river_elwha.txt
+2026-01-23 13:55:09 | INFO | P02 | WROTE file: gracetulsi_river_hoh.txt
+2026-01-23 13:55:09 | INFO | P02 | WROTE file: gracetulsi_river_sol_duc.txt
+2026-01-23 13:55:09 | INFO | P02 | WROTE file: gracetulsi_river_dosewallips.txt
+2026-01-23 13:55:09 | INFO | P02 | START FUNCTION 4: create_files_periodically()
+2026-01-23 13:55:09 | INFO | P02 | WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.
+2026-01-23 13:55:09 | INFO | P02 | Waiting seconds between files: 3
+2026-01-23 13:55:09 | INFO | P02 | Number of files to create: 13
+2026-01-23 13:55:09 | INFO | P02 | WROTE file: gracetulsi_01.txt
+2026-01-23 13:55:09 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:55:12 | INFO | P02 | WROTE file: gracetulsi_02.txt
+2026-01-23 13:55:12 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:55:15 | INFO | P02 | WROTE file: gracetulsi_03.txt
+2026-01-23 13:55:15 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:55:18 | INFO | P02 | WROTE file: gracetulsi_04.txt
+2026-01-23 13:55:18 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:55:21 | INFO | P02 | WROTE file: gracetulsi_05.txt
+2026-01-23 13:55:21 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:55:24 | INFO | P02 | WROTE file: gracetulsi_06.txt
+2026-01-23 13:55:24 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:55:27 | INFO | P02 | WROTE file: gracetulsi_07.txt
+2026-01-23 13:55:27 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:55:30 | INFO | P02 | WROTE file: gracetulsi_08.txt
+2026-01-23 13:55:30 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:55:33 | INFO | P02 | WROTE file: gracetulsi_09.txt
+2026-01-23 13:55:33 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:55:36 | INFO | P02 | WROTE file: gracetulsi_10.txt
+2026-01-23 13:55:36 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:55:39 | INFO | P02 | WROTE file: gracetulsi_11.txt
+2026-01-23 13:55:39 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:55:42 | INFO | P02 | WROTE file: gracetulsi_12.txt
+2026-01-23 13:55:42 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:55:45 | INFO | P02 | WROTE file: gracetulsi_13.txt
+2026-01-23 13:55:45 | INFO | P02 | Waiting 3 seconds...
+2026-01-23 13:55:48 | INFO | P02 | END main()

@@ -97,7 +97,7 @@ def create_files_from_numeric_range() -> None:
 
     # For each number in the range (add one to the end to be INCLUSIVE)
     for year in range(start_year, end_year + 1):
-        # Define a filename that starts with my name and uses the quarter number
+        # Define a filename that starts with my name and uses the year number
         filename: str = f"gracetulsi_year_{year}.txt"
         # Define the path for my new file
         path: Path = ROOT_DIR / filename
@@ -105,6 +105,50 @@ def create_files_from_numeric_range() -> None:
         content: str = f"Report for calendar year: {year}\n"
         # Call the provided helper function to write the file and log it
         write_text_file(path, content)
+
+
+# === BONUS: CREATE DIRECTORIES FOR REAL-WORLD WORK AREAS ===
+
+
+def create_center_directories() -> None:
+    """
+    Create directories for real-world work areas I use regularly.
+
+    Arguments: None
+    Returns: None
+    """
+
+    # Log the start of this function
+    LOG.info("START BONUS FUNCTION: create_center_directories()")
+
+    # Define a list of center directory names
+    centers = [
+        "writing_center",
+        "math_center",
+        "tutoring_center",
+        "etutoring",
+        "phi_theta_kappa",
+        "ai_committee",
+        "digital_equity_committee",
+        "center_for_equity_teaching_and_learning",
+    ]
+
+    # Log how many directories will be created
+    LOG.info(f"Number of centers to create: {len(centers)}")
+
+    # For each center name in the list
+    for center in centers:
+        # Define the path for the new directory
+        directory_path: Path = ROOT_DIR / center
+
+        # Create the directory if it does not already exist
+        directory_path.mkdir(parents=True, exist_ok=True)
+
+        # Log the directory creation
+        LOG.info(f"Created directory: {directory_path}")
+
+        # Print confirmation to the console
+        print(f"✔ Created directory: {directory_path}")
 
 
 # === DECLARE REPETITION FUNCTION 2: FOR ITEM IN LIST ===
@@ -212,7 +256,9 @@ def create_files_periodically() -> None:
         # Define the path for my new file
         path: Path = ROOT_DIR / filename
         # Define some content to put in the new file
-        content: str = f"Automated file {i} created after waiting {wait_seconds} seconds\n"
+        content: str = (
+            f"Automated file {i} created after waiting {wait_seconds} seconds\n"
+        )
         # Call the provided helper function to write the file and log it
         write_text_file(path, content)
 
@@ -243,6 +289,9 @@ def main() -> None:
 
     # Task 1. Create one file for each number in a range
     create_files_from_numeric_range()
+
+    # BONUS: Create directories for real-world work areas
+    create_center_directories()
 
     # Task 2. Create one file for each item in a list
     create_files_from_list()
