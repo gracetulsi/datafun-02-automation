@@ -75,10 +75,6 @@ def write_text_file(path: Path, content: str) -> None:
 
 
 def create_files_from_numeric_range() -> None:
-    # TODO: Create a file for each year in the range 2023 to 2026 inclusive.
-    # TODO: Change the docstring, variable names, code, and log messages accordingly.
-    # TODO: Change the filename format to start with your name or alias.
-    # TODO: Customize the content of each created file.
     """Create one file per year for a given inclusive year range.
 
     Arguments: None
@@ -127,20 +123,20 @@ def create_files_from_list() -> None:
     # Log the start of this function
     LOG.info("START FUNCTION 2: create_files_from_list()")
 
-    # Define a pet list
-    pet_list: list[str] = ["dog", "cat", "fish"]
+    # Define an activities list
+    activities_list: list[str] = ["backpacking", "hiking", "paddleboarding", "yoga"]
 
-    # Log my pet list
-    LOG.info(f"Pet list ={pet_list}")
+    # Log my activities list
+    LOG.info(f"Activities list ={activities_list}")
 
-    # For each pet name in the pet list (must have a colon and indentation matters!)
-    for pet_name in pet_list:
-        # Define a filename that starts with my name and uses this pet name
-        filename: str = f"case_{pet_name}.txt"
+    # For each activity name in the activities list (must have a colon and indentation matters!)
+    for activity in activities_list:
+        # Define a filename that starts with my name and uses this activity name
+        filename: str = f"gracetulsi_{activity}.txt"
         # Define the path for my new file
         path: Path = ROOT_DIR / filename
         # Define some content to put in the new file
-        content: str = f"Here is my pet data for pet: '{pet_name}'\n"
+        content: str = f"Here is my activity data for activities: '{activity}'\n"
         # Call the provided helper function to write the file and log it
         write_text_file(path, content)
 
