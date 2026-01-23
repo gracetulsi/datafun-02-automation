@@ -140,11 +140,7 @@ def create_files_from_list() -> None:
 
 
 def create_files_using_list_comprehension() -> None:
-    # TODO: Create a file for each item in a new list you transformed USING A LIST COMPREHENSION (do not use pets).
-    # TODO: Change the docstring, variable names, code, and log messages accordingly.
-    # TODO: Change the filename format to start with your name or alias.
-    # TODO: Customize the content of each created file.
-    """Create files by transforming names using list comprehension.
+    """Create files by transforming a list of river names using list comprehension.
 
     Arguments: None
 
@@ -156,25 +152,25 @@ def create_files_using_list_comprehension() -> None:
     LOG.info("WHY: They are super compact list transformations.")
     LOG.info("Read it as <do this logic> FOR each <item> IN <list>.")
 
-    # Define my pet list
-    pet_list: list[str] = ["dog", "cat", "fish"]
-    # Log my pet list
-    LOG.info(f"Pet list ={pet_list}")
+    # Define my rivers list
+    rivers_list: list[str] = ["elwha", "hoh", "sol_duc", "dosewallips"]
+    # Log my rivers list
+    LOG.info(f"Rivers list ={rivers_list}")
 
     # Define a prefix (or any other transformation logic)
-    prefix = "favorite_"
+    prefix = "river_"
 
-    # Use list comprehension syntax to create a new list from the pet list
-    favorite_list: list[str] = [f"{prefix}{name}" for name in pet_list]
+    # Use list comprehension syntax to create a new list from the rivers list
+    river_list: list[str] = [f"{prefix}{name}" for name in rivers_list]
 
-    # For each favorite name in the new favorite list
-    for favorite in favorite_list:
+    # For each river name in the transformed river list
+    for river in river_list:
         # Define a file name that starts with my name and uses this favorite name
-        filename: str = f"case_{favorite}.txt"
+        filename: str = f"gracetulsi_{river}.txt"
         # Define the path for my new file
         path: Path = ROOT_DIR / filename
         # Define some content to put in the new file
-        content: str = f"Here is the special data about my '{favorite}'\n"
+        content: str = f"Environmental report for '{river}'\n"
         # Call the provided helper function to write the file and log it
         write_text_file(path, content)
 
